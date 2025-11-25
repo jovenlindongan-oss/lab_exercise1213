@@ -1,0 +1,20 @@
+
+Student 1
+
+Name: Florence Chua
+
+Age: 19
+
+Course: BSIT
+
+-------------------------------
+
+Student 2
+
+Name: Jovenfred Lindongan
+
+Age: 19
+
+Course: BSIT
+
+-------------------------------
